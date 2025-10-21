@@ -1,0 +1,291 @@
+{
+  "pakets": [
+    {
+      "nama": "Paket Hemat 5GB",
+      "kuota": "5",
+      "durasi": 7,
+      "harga": 25000,
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "nama": "Paket Internet 10GB",
+      "kuota": 10,
+      "durasi": 30,
+      "harga": 45000
+    },
+    {
+      "id": "3",
+      "nama": "Paket Unlimited",
+      "kuota": null,
+      "durasi": 30,
+      "harga": 230000,
+      "unlimited": true
+    },
+    {
+      "id": "4",
+      "nama": "Paket Malam 20GB",
+      "kuota": 20,
+      "durasi": 30,
+      "harga": 50000,
+      "keterangan": "Kuota hanya berlaku dari pukul 01.00 - 06.00"
+    },
+    {
+      "id": "5",
+      "nama": "Paket 50GB",
+      "kuota": 50,
+      "durasi": 30,
+      "harga": 120000
+    },
+    {
+      "id": "6",
+      "nama": "Paket 100GB",
+      "kuota": 100,
+      "durasi": 30,
+      "harga": 200000
+    },
+    {
+      "id": "7",
+      "nama": "Paket 100",
+      "kuota": 100,
+      "durasi": 60,
+      "harga": 350000
+    },
+    {
+      "id": "8",
+      "nama": "Paket 500GB",
+      "kuota": 500,
+      "durasi": 180,
+      "harga": 800000
+    },
+    {
+      "id": "9",
+      "nama": "Paket 1TB",
+      "kuota": 1000,
+      "durasi": 360,
+      "harga": 1500000
+    },
+    {
+      "id": "10",
+      "nama": "Paket Unlimited",
+      "kuota": null,
+      "durasi": 60,
+      "harga": 400000,
+      "unlimited": true
+    },
+    {
+      "nama": "Paket Unlimited",
+      "kuota": null,
+      "durasi": 180,
+      "harga": 1000000,
+      "id": "11",
+      "unlimited": true
+    },
+    {
+      "id": "12",
+      "nama": "Paket Unlimited",
+      "kuota": null,
+      "durasi": 360,
+      "harga": 2000000,
+      "unlimited": true
+    },
+    {
+      "id": "13",
+      "nama": "Paket Happy 50GB",
+      "kuota": 50,
+      "durasi": 28,
+      "harga": 112000
+    },
+    {
+      "id": "14",
+      "nama": "Paket Happy 80GB",
+      "kuota": 80,
+      "durasi": 28,
+      "harga": 180000
+    },
+    {
+      "id": "15",
+      "nama": "Paket Happy 100GB",
+      "kuota": 100,
+      "durasi": 28,
+      "harga": 190000
+    },
+    {
+      "id": "16",
+      "nama": "Paket Internet 10GB",
+      "kuota": 10,
+      "durasi": 7,
+      "harga": 30000
+    },
+    {
+      "id": "17",
+      "nama": "Paket 7GB",
+      "kuota": 7,
+      "durasi": 5,
+      "harga": 15000
+    },
+    {
+      "id": "18",
+      "nama": "Paket 5GB",
+      "kuota": 5,
+      "durasi": 2,
+      "harga": 10000
+    },
+    {
+      "id": "19",
+      "nama": "Paket 2GB",
+      "kuota": 2,
+      "durasi": 1,
+      "harga": 7000
+    },
+    {
+      "id": "20",
+      "nama": "Paket 1GB",
+      "kuota": 1,
+      "durasi": 1,
+      "harga": 5000
+    }
+  ],
+  "transaksi": [
+    {
+      "id": "da87",
+      "customer": "Muhammad Afiq Firdaus",
+      "paketId": "1",
+      "nama": "Paket Hemat 5GB",
+      "durasi": 7,
+      "harga": 25000,
+      "provider": "XL",
+      "nomorHp": "08954516731445",
+      "tanggal": "10/19/2025, 5:34:23 PM"
+    },
+    {
+      "id": "5a23",
+      "customer": "Muhammad Afiq Firdaus",
+      "paketId": "1",
+      "nama": "Paket Hemat 5GB",
+      "durasi": 7,
+      "harga": 25000,
+      "provider": "XL",
+      "nomorHp": "081123117314",
+      "tanggal": "10/19/2025, 6:12:53 PM"
+    },
+    {
+      "id": "4d9d",
+      "customer": "Muhammad Afiq Firdaus",
+      "paketId": "19",
+      "nama": "Paket 2GB",
+      "durasi": 1,
+      "harga": 7000,
+      "provider": "Axis",
+      "nomorHp": "08397123614",
+      "tanggal": "10/19/2025, 6:13:05 PM"
+    },
+    {
+      "id": "f385",
+      "customer": "Muhammad Afiq Firdaus",
+      "paketId": "12",
+      "nama": "Paket Unlimited",
+      "durasi": 360,
+      "harga": 2000000,
+      "provider": "Smartfren",
+      "nomorHp": "083312842134",
+      "tanggal": "10/19/2025, 6:13:16 PM"
+    },
+    {
+      "id": "9c57",
+      "customer": "Muhammad Afiq Firdaus",
+      "paketId": "1",
+      "nama": "Paket Hemat 5GB",
+      "durasi": 7,
+      "harga": 25000,
+      "provider": "Telkomsel",
+      "nomorHp": "089765367",
+      "tanggal": "10/19/2025, 8:19:30 PM"
+    },
+    {
+      "id": "799a",
+      "customer": "Muhammad Afiq Firdaus",
+      "paketId": "1",
+      "nama": "Paket Hemat 5GB",
+      "durasi": 7,
+      "harga": 25000,
+      "provider": "Indosat",
+      "nomorHp": "08312414122",
+      "tanggal": "10/20/2025, 5:31:01 PM"
+    },
+    {
+      "id": "5a07",
+      "customer": "Muhammad Afiq Firdaus",
+      "paketId": "1",
+      "nama": "Paket Hemat 5GB",
+      "durasi": 7,
+      "harga": 25000,
+      "provider": "Tri",
+      "nomorHp": "08912315132",
+      "tanggal": "10/20/2025, 7:56:08 PM"
+    },
+    {
+      "id": "0ba9",
+      "customer": "afiq firdaus",
+      "paketId": "1",
+      "nama": "Paket Hemat 5GB",
+      "durasi": 7,
+      "harga": 25000,
+      "provider": "XL",
+      "nomorHp": "09897341112",
+      "tanggal": "10/21/2025, 2:38:25 AM"
+    },
+    {
+      "id": "211f",
+      "customer": "Muhammad Afiq Firdaus",
+      "paketId": "16",
+      "nama": "Paket Internet 10GB",
+      "durasi": 7,
+      "harga": 30000,
+      "provider": "XL",
+      "nomorHp": "081241245213",
+      "tanggal": "10/21/2025, 8:20:55 AM"
+    },
+    {
+      "id": "8ee9",
+      "customer": "Muhammad Afiq Firdaus",
+      "paketId": "1",
+      "nama": "Paket Hemat 5GB",
+      "durasi": 7,
+      "harga": 25000,
+      "provider": "Telkomsel",
+      "nomorHp": "08913412387",
+      "tanggal": "10/21/2025, 10:25:08 AM"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "email": "afiq@gmail.com",
+      "password": "12345",
+      "nama": "Muhammad Afiq Firdaus",
+      "role": "customer"
+    },
+    {
+      "id": "2",
+      "email": "admin@gmail.com",
+      "password": "12345",
+      "nama": "Admin Pengelola",
+      "role": "admin"
+    },
+    {
+      "id": "1760922518725",
+      "nama": "afiq customer",
+      "email": "afiqc@gmail.com",
+      "password": "afiq",
+      "role": "customer"
+    },
+    {
+      "id": "1760989084074",
+      "nama": "afiq firdaus",
+      "email": "afiq1@gmail.com",
+      "password": "afiq",
+      "role": "customer"
+    }
+  ]
+}
